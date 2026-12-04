@@ -14,3 +14,5 @@
 - C++nC/visual/magicalRandoMoveNumber: We solve it its just for condition that had miss variabel and logics, and we push it.
 # 26-11-2026
 - C++nC/visual/magicalRandoMoveNumber: we still grind here
+# 4-12-2026
+- [C++] [visual]: so we finish the lecture lets explore for the rest and just fo it as far as u can
