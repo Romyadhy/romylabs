@@ -16,5 +16,8 @@
 - C++nC/visual/magicalRandoMoveNumber: we still grind here
 # 4-12-2026
 - [C++] [visual]: so we finish the lecture lets explore for the rest and just fo it as far as u can
-# 5-12-2026
-- [RUST]: 
+# 5-12-2026 - 6-12-2026
+- [RUST]: Setting UP start rust for neovim and local linux
+# 6-12-2026 
+- [RUST] rust hello word and start grinding
+
