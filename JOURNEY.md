@@ -19,5 +19,6 @@
 # 5-12-2026 - 6-12-2026
 - [RUST]: Setting UP start rust for neovim and local linux
 # 6-12-2026 
-- [RUST] rust hello word and start grinding
-
+- [RUST]: rust hello word and start grinding
+# 9-12-2026
+- [RUST]: So there is 2 way to use rush in here using rustc compiler and use cargo. Its like C/C++ basiccally we can run both file code or run the whole project like cmake or make. [RUSTBOOK](https://doc.rust-lang.org/book/?utm_source=chatgpt.com) 
